@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="node" attr.name="color" attr.type="string"/>
+<graph edgedefault="undirected"><node id="R0">
+  <data key="d0">red</data>
+</node>
+<node id="R1">
+  <data key="d0">red</data>
+</node>
+<node id="R2">
+  <data key="d0">red</data>
+</node>
+<node id="R3">
+  <data key="d0">red</data>
+</node>
+<node id="B0_0">
+  <data key="d0">blue</data>
+</node>
+<node id="B0_1">
+  <data key="d0">blue</data>
+</node>
+<node id="B0_2">
+  <data key="d0">blue</data>
+</node>
+<node id="B0_3">
+  <data key="d0">blue</data>
+</node>
+<node id="B0_4">
+  <data key="d0">blue</data>
+</node>
+<node id="B0_5">
+  <data key="d0">blue</data>
+</node>
+<node id="B1_0">
+  <data key="d0">blue</data>
+</node>
+<node id="B1_1">
+  <data key="d0">blue</data>
+</node>
+<node id="B2_0">
+  <data key="d0">blue</data>
+</node>
+<node id="B2_1">
+  <data key="d0">blue</data>
+</node>
+<node id="B2_2">
+  <data key="d0">blue</data>
+</node>
+<node id="B2_3">
+  <data key="d0">blue</data>
+</node>
+<node id="B2_4">
+  <data key="d0">blue</data>
+</node>
+<edge source="R0" target="R1"/>
+<edge source="R0" target="B0_0"/>
+<edge source="R0" target="B0_1"/>
+<edge source="R0" target="B0_2"/>
+<edge source="R0" target="B0_3"/>
+<edge source="R0" target="B0_4"/>
+<edge source="R0" target="B0_5"/>
+<edge source="R1" target="R2"/>
+<edge source="R1" target="B1_0"/>
+<edge source="R1" target="B1_1"/>
+<edge source="R2" target="R3"/>
+<edge source="R2" target="B2_0"/>
+<edge source="R2" target="B2_1"/>
+<edge source="R2" target="B2_2"/>
+<edge source="R2" target="B2_3"/>
+<edge source="R2" target="B2_4"/>
+</graph></graphml>
